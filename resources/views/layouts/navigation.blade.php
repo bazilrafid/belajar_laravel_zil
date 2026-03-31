@@ -6,7 +6,7 @@
                 <!-- Logo -->
                 <div class="shrink-0 flex items-center">
                     <a href="{{ route('dashboard') }}">
-                        <x-application-logo class="block h-9 w-auto fill-current text-gray-800" />
+                        <img src="{{ asset('images/boxes.png') }}" class="block h-9 w-auto fill-current text-gray-800" />
                     </a>
                 </div>
 
@@ -14,6 +14,23 @@
                 <div class="hidden space-x-8 sm:-my-px sm:ms-10 sm:flex">
                     <x-nav-link :href="route('dashboard')" :active="request()->routeIs('dashboard')">
                         {{ __('Dashboard') }}
+                    </x-nav-link>
+                </div>
+                <div class="hidden space-x-8 sm:-my-px sm:ms-10 sm:flex">
+                    <x-nav-link :href="route('buku.index')" :active="request()->routeIs('buku.index')">
+                        {{ __('Buku') }}
+                    </x-nav-link>
+                </div>
+
+                <div class="hidden space-x-8 sm:-my-px sm:ms-10 sm:flex">
+                    <x-nav-link :href="route('alat_tulis.index')" :active="request()->routeIs('alat_tulis.index')">
+                        {{ __('Alat Tulis') }}
+                    </x-nav-link>
+                </div>
+
+                <div class="hidden space-x-8 sm:-my-px sm:ms-10 sm:flex">
+                    <x-nav-link :href="route('senpi.index')" :active="request()->routeIs('senpi.index')">
+                        {{ __('Senjata Api') }}
                     </x-nav-link>
                 </div>
             </div>
